@@ -196,6 +196,13 @@ section{
 }
 
 
+/* PROYECTOS */
+
+.card .btn{
+    display: inline-block;
+    margin-top: 2vh;
+}
+
 /* FORMACION */
 
 .formacion_item{
