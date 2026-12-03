@@ -102,6 +102,13 @@ section{
     opacity: 0.7;
 }
 
+.subtitulo{
+    font-size: 1.1vw;
+    color: #66ffbb;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
 .glow{
     color: #00ff88;
     text-shadow: 0 0 20px rgba(0,255,140,0.6);
@@ -227,6 +234,8 @@ footer h3{
         height: auto;
         padding: 1vh;
         border-radius: 15px;
+        flex-direction: column;
+        gap: 1vh;
     }
 
     ul{
@@ -235,7 +244,11 @@ footer h3{
     }
 
     .logo{
-        display: none;
+        font-size: 4.5vw;
+    }
+
+    .subtitulo{
+        font-size: 4vw;
     }
 
     a{
@@ -245,7 +258,7 @@ footer h3{
 
     .inicio_section{
         grid-template-columns: 1fr;
-        padding: 0 6vw;
+        padding: 16vh 6vw 0 6vw;
         text-align: center;
         gap: 6vh;
     }
