@@ -1,0 +1,142 @@
+/* GENERAL */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background-color: #ddd;
+}
+
+/* BODY */
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: #fff;
+    color: #111;
+    line-height: 1.4;
+}
+
+/* HEADER */
+header{
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo{
+    font-size: 48px;
+    letter-spacing: -2px;
+    color: #f26c21;
+}
+
+.fecha-hoy{
+    font-size: 13px;
+    color: #777;
+}
+
+/* SECCIONES */
+.secciones{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 12px;
+    background-color: #111;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.secciones a:hover{
+    color: #f26c21;
+}
+
+/* CONTENIDO */
+main{
+    width: 1100px;
+    margin: 30px auto;
+}
+
+/* Portada */
+.portada{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.principal h2{
+    font-size: 34px;
+    line-height: 1.15;
+    margin: 15px 0 10px 0;
+}
+
+.principal p{
+    font-size: 17px;
+    color: #555;
+}
+
+.laterales{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.lateral h3{
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+/* Más noticias */
+.titulo-seccion{
+    margin: 30px 0 15px 0;
+    padding-left: 10px;
+    border-left: 4px solid #f26c21;
+    font-size: 22px;
+}
+
+.noticias{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.seccion{
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #f26c21;
+    text-transform: uppercase;
+}
+
+.noticia h3{
+    font-size: 17px;
+    margin-top: 4px;
+}
+
+article h2:hover,
+article h3:hover{
+    color: #f26c21;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 25px;
+    background-color: #111;
+    color: #aaa;
+    font-size: 14px;
+}
