@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sueldia Webs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body{
+            font-family: "Roboto", sans-serif;
+            background-color: #1a1a1a;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .paginas{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .paginas a{
+            width: 260px;
+            padding: 30px;
+            background-color: #272727;
+            border-radius: 12px;
+            color: #fff;
+            text-decoration: none;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .paginas a:hover{
+            transform: scale(1.05);
+        }
+
+        .paginas h2{
+            margin-bottom: 6px;
+        }
+
+        .paginas p{
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mis páginas</h1>
+
+    <section class="paginas">
+        <a href="Tubito/">
+            <h2>Ñoutube</h2>
+            <p>Página de videos</p>
+        </a>
+        <a href="Noticias/">
+            <h2>Ñoticias</h2>
+            <p>Noticias absurdas</p>
+        </a>
+    </section>
+</body>
+</html>
