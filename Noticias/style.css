@@ -132,6 +132,36 @@ article h3:hover{
     cursor: pointer;
 }
 
+/* NOTA */
+.nota{
+    width: 750px;
+}
+
+.volver{
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.volver:hover{
+    color: #f26c21;
+}
+
+.nota h2{
+    font-size: 34px;
+    line-height: 1.15;
+    margin: 5px 0 20px 0;
+}
+
+.nota img{
+    margin-bottom: 20px;
+}
+
+.nota p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
 /* FOOTER */
 footer{
     text-align: center;
